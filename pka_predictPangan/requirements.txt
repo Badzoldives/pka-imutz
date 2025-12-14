@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+requests
+beautifulsoup4
+lxml
+openpyxl
+flask
+flask-cors
